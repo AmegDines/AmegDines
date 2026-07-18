@@ -104,9 +104,16 @@ A Java-based application that provides interactive wellness guidance using modul
 
 ## 📊 GitHub Stats
 
-![AmegDines's GitHub Stats](https://github-readme-stats.vercel.app/api?username=AmegDines&show_icons=true&theme=radical&hide_border=true)
+![](https://github-readme-stats.shion.dev/api?username=AmegDines&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=AmegDines&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=AmegDines&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AmegDines&layout=compact&theme=radical&hide_border=true)
+
+---
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko)
 
 ---
 
