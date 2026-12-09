@@ -1,4 +1,4 @@
-# Hi, I'm Ameg Dinesh
+# Hi, I'm Ameg Dines
 
 ### Computer Science Engineering Student | AI/ML & Backend Developer | Aspiring Software Engineer
 
