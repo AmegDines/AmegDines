@@ -1,171 +1,168 @@
-# 👋 Welcome to my GitHub Profile!
+# Hi, I'm Ameg Dinesh
 
-Passionate Software Engineering student focused on building scalable, production-ready applications. I enjoy solving complex problems through full-stack development, backend engineering, cloud technologies, and AI/ML. Constantly learning, building, and contributing to impactful software solutions.
+### Computer Science Engineering Student | AI/ML & Backend Developer | Aspiring Software Engineer
 
----
+I’m a Computer Science Engineering student interested in building practical software solutions using **Artificial Intelligence, Machine Learning, Data Science, and Backend Development**.
 
-## 🚀 About Me
-
-- 🎓 **Computer Science Engineering Student** | Aspiring Software Engineer
-- 💼 **Full-Stack Developer** | **Backend Developer** | **AI/ML Enthusiast**
-- 🔭 Building scalable full-stack applications with modern technologies
-- 🌱 Strengthening Data Structures & Algorithms for coding interviews
-- 💡 Learning System Design, Microservices, and Cloud Architecture
-- 🤝 Open to collaboration, internships, and contributing to impactful projects
-- 📚 Passionate about clean code, scalability, and best practices
+I enjoy exploring how intelligent systems work, solving problems through code, and developing projects that connect modern AI technologies with real-world applications.
 
 ---
 
-## 💻 Tech Stack
+## About Me
 
-### 🔤 Programming Languages
-![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/-SQL-336791?style=flat&logo=postgresql&logoColor=white)
-
-### 🎨 Frontend Development
-![React.js](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat&logo=next.js&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34C26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-
-### ⚙️ Backend Development
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![REST APIs](https://img.shields.io/badge/-REST%20APIs-FF6C37?style=flat&logo=postman&logoColor=white)
-
-### 🗄️ Databases
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
-
-### ☁️ Cloud & DevOps
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
-![Jenkins](https://img.shields.io/badge/-Jenkins-D24939?style=flat&logo=jenkins&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
-
-### 🤖 Machine Learning & Data Science
-![Scikit-learn](https://img.shields.io/badge/-Scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat&logo=numpy&logoColor=white)
-
-### 🎯 Core Computer Science
-- Data Structures & Algorithms
-- Object-Oriented Programming (OOP)
-- Database Management Systems (DBMS)
-- Operating Systems
-- Computer Networks
+- Currently exploring **Agentic AI, LLM applications, and intelligent automation**.
+- Interested in **Data Science, Machine Learning, and Backend Engineering**.
+- Building projects involving AI agents, databases, APIs, and data-driven applications.
+- Continuously strengthening my foundations in **Data Structures, Algorithms, and Computer Science**.
+- Focused on writing maintainable code and developing solutions with practical value.
 
 ---
 
-## 📌 Featured Projects
+## Featured Projects
 
-### 🏠 [Bengaluru House Price Predictor](https://github.com/AmegDines/bengaluru-house-price-predictor)
-An AI-powered real estate platform that predicts property prices using Machine Learning with a full-stack architecture. Built with cutting-edge technologies for scalability and reliability.
+### 1. Finch Agent — SQL Query Generator Agent
 
-**Tech Stack:** Next.js, FastAPI, Machine Learning (Scikit-learn, Pandas), Docker, AWS EKS, Jenkins, Prometheus/Grafana, PostgreSQL
+**Tech:** Python · LangGraph · FastAPI · ChromaDB · SQLAlchemy · Slack
 
-**Highlights:**
-- Real-time price predictions using Linear Regression & Data Preprocessing
-- Containerized microservices with Docker & Kubernetes orchestration
-- CI/CD pipeline with Jenkins for automated deployments
-- Monitoring & alerting with Prometheus/Grafana
+A Slack-integrated, multi-agent financial data assistant inspired by Uber's Finch architecture.
 
----
+- Converts natural-language questions into SQL queries.
+- Uses LangGraph to coordinate specialized agents.
+- Uses retrieval-augmented generation (RAG) for schema context and SQL examples.
+- Integrates with a read-only reporting database.
+- Includes SQL validation, query limits, and error-correction workflows.
+- Supports report retrieval and responses with document references.
 
-### 📅 [Event Manager – Handles & Reminds Events](https://github.com/AmegDines/event-manager)
-A full-stack event management application with comprehensive features for scheduling, authentication, and event coordination. Designed with scalability and reusability in mind.
+[View Repository](https://github.com/AmegDines/SQL-Query-Generator-Agent)
 
-**Tech Stack:** Next.js, React, FastAPI, Java, PostgreSQL, REST APIs
+### 2. Bengaluru House Price Predictor
 
-**Highlights:**
-- User authentication & authorization
-- Event scheduling, registration, and reminders
-- Reusable APIs with clean architecture
-- Full CRUD operations
-- Responsive UI with modern design
+**Tech:** Python · Machine Learning · Data Science
 
----
+A machine learning project focused on predicting house prices in Bengaluru using property-related data.
 
-### 🤖 [Mental Health Support Simulator](https://github.com/AmegDines/mental-health-support-simulator)
-A Java-based application that provides interactive wellness guidance using modular programming and object-oriented design principles.
+- Explores and preprocesses housing data.
+- Applies machine learning techniques to estimate property prices.
+- Demonstrates a practical application of predictive analytics.
 
-**Tech Stack:** Java, Object-Oriented Programming, Modular Architecture
+[View Repository](https://github.com/AmegDines/Bengaluru-House-Price-Predictor)
 
-**Highlights:**
-- Interactive user experience with wellness recommendations
-- Well-structured OOP design patterns
-- Scalable and maintainable codebase
+### 3. Event Manager
 
----
+**Tech:** Python
 
-## 📊 GitHub Stats
+An event management project designed to help organize events and manage reminders.
 
-![](https://github-readme-stats.shion.dev/api?username=AmegDines&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=AmegDines&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=AmegDines&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+- Supports event organization and tracking.
+- Focuses on simplifying event management through software.
 
----
+[View Repository](https://github.com/AmegDines/Event-Management)
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko)
+### 4. Additional Projects & Technical Practice
+
+Explore my other repositories covering programming, machine learning, and problem-solving:
+
+- [ML Project](https://github.com/AmegDines/ML-Project)
+- [Python Projects](https://github.com/AmegDines/Project-python)
+- [DSA in C++](https://github.com/AmegDines/DSA-Cpp-Practise)
+- [Personal Portfolio](https://github.com/AmegDines/Portfolio)
 
 ---
 
-## 🏆 Achievements & Certifications
+## Technical Skills
 
-- 🏅 **Oracle AI Foundations Certified**
-- 🏅 **Oracle Data Platform Foundations Certified**
-- 💻 Built multiple full-stack and AI-powered applications using modern technologies
-- ☁️ Hands-on experience with Docker, Kubernetes, AWS EKS, and Jenkins CI/CD
-- 📈 Developed end-to-end Machine Learning applications with cloud deployment
-- 🌱 Strong foundation in Java, Python, Data Structures & Algorithms, DBMS, and OOP
-- 🚀 Continuously improving skills in System Design, Cloud Computing, and Software Engineering
+### Programming Languages
 
----
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,cpp,js,ts](https://skillicons.dev/icons?i=python,java,cpp,js,ts)" alt="Programming languages" />
+\</p>
 
-## 🎯 Currently Learning
+### AI, Machine Learning & Data Science
 
-- 🏗️ **System Design & Architecture** – Building scalable distributed systems
-- 🔧 **Microservices** – Breaking down monolithic applications
-- ☁️ **Advanced Cloud Architecture** – Leveraging AWS services for production-grade applications
-- 📦 **MLOps** – Deploying and monitoring production-ready AI/ML models
-- 🔄 **Advanced CI/CD** – Improving deployment pipelines and automation
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=pytorch,sklearn](https://skillicons.dev/icons?i=pytorch,sklearn)" alt="AI and machine learning technologies" />
+\</p>
 
----
+Areas of interest:
 
-## 📫 Let's Connect!
+- Machine Learning
+- Data Analysis
+- Large Language Models
+- Agentic AI
+- Retrieval-Augmented Generation (RAG)
+- Multi-Agent Systems
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ameg-dines/)
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/AmegDines)
-[![LeetCode](https://img.shields.io/badge/-LeetCode-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/Amegh/)
-[![Portfolio](https://img.shields.io/badge/-Portfolio-FF6B6B?style=flat&logo=firefox&logoColor=white)](https://portfolio-1q9oxj556-amegdines6-3015s-projects.vercel.app/)
-[![Email](https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:amegdines@gmail.com)
+### Backend & Web Development
 
----
+\<p>   \<img src="[https://skillicons.dev/icons?i=fastapi,nodejs,express,nextjs,react](https://skillicons.dev/icons?i=fastapi,nodejs,express,nextjs,react)" alt="Backend and web development technologies" /> \</p>
 
-## 💬 Let's Collaborate!
+### Databases & Data Tools
 
-I'm always interested in:
-- 🤝 Collaborating on full-stack and backend projects
-- 💡 Discussing system design, cloud architecture, and software engineering best practices
-- 🎓 Contributing to open-source projects and learning from the community
-- 🚀 Exploring innovative solutions to real-world problems
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb](https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb)" alt="Database technologies" />
+\</p>
 
-Feel free to reach out via [LinkedIn](https://www.linkedin.com/in/ameg-dines/) or [Email](mailto:amegdines@gmail.com) for internships, project collaborations, or just a great conversation about tech!
+- SQL
+- SQLAlchemy
+- ChromaDB
 
----
+### Tools & Platforms
 
-## 📈 What I'm Working On
-
-- Building scalable Full-Stack applications using Next.js and FastAPI
-- Strengthening Data Structures & Algorithms for coding interviews
-- Learning System Design, Microservices, and Cloud Architecture
-- Improving expertise in Docker, Kubernetes, AWS, and CI/CD
-- Exploring MLOps and production-ready AI applications
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,git,github,linux,vscode](https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,git,github,linux,vscode)" alt="Development tools and platforms" />
+\</p>
 
 ---
 
-**Happy coding!** 🎉 | Last updated: July 2026
+## Certifications & Learning
+
+- **Hugging Face** — AI Agents Course
+- **Oracle** — AI Foundations Certified
+- **Oracle** — Data Platform Foundations Certified
+
+---
+
+## GitHub Statistics
+
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=AmegDines&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=AmegDines\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub statistics" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=AmegDines&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=AmegDines\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used programming languages" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=AmegDines&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=AmegDines\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=AmegDines&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=AmegDines\&theme=tokyo-night\&hide_border=true)" alt="GitHub contribution activity graph" />
+\</p>
+
+---
+
+## Currently Exploring
+
+- Agentic AI and multi-agent architectures
+- LLM-powered applications
+- RAG pipelines and vector databases
+- Machine Learning and Data Science
+- Backend system design
+- Database engineering and SQL optimization
+
+---
+
+## Connect With Me
+
+\<p>
+&#x20; \<a href="[https://www.linkedin.com/in/ameg-dines](https://www.linkedin.com/in/ameg-dines)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:amegdines\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />
+&#x20; \</a>
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>Building, learning, experimenting, and improving — one project at a time.\</i>
+\</p>
